@@ -1,0 +1,31 @@
+# Environment & API keys
+.env
+.env.*
+*.env
+!.env.example
+backend/.env
+
+# API keys / secrets files
+secrets.json
+secrets.yaml
+secrets.yml
+config/secrets.*
+**/api_keys.*
+credentials.json
+
+# Node
+node_modules/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
